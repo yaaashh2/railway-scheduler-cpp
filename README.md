@@ -2,6 +2,10 @@
 
 An object-oriented C++ console application for scheduling passenger and freight trains, calculating maintenance block delays using runtime polymorphism, and persisting schedules to disk.
 
+## Demo
+
+![Railway Scheduler CLI Demo](docs/demo.png)
+
 ## Key OOP & Systems Concepts
 
 - **Abstraction & Inheritance:** `Train` abstract base class defines the common interface (`calculateDelay`, `getType`, `display`, `toFileRecord`).
